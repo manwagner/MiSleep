@@ -48,6 +48,7 @@ Lo que ya existe y condiciona el diseño:
 2. **Estadísticas por noche** (pantalla nueva en Compose, datos de Room): duración de la sesión, % del tiempo con ronquido, eventos/hora, pico dB, histograma por hora, lista de noches con tendencia. Enteros, "sin dato" cuando falta, mismo criterio que sleepLab.
 3. **Timeline con reproducción**: ya existe el historial con clips; agregar vista de la noche como barra de 8 h con marcas clicables.
 4. **Arranque confiable**: botón grande "Dormir" + notificación persistente con "Detener"; opcional, un reminder a la hora de acostarse (no auto-start: en Android 15 no se puede arrancar un FGS `microphone` desde background ni desde `BOOT_COMPLETED`).
+5. **Copia del gráfico en vivo (batería)**: en `SnoreDetectionService.kt`, cada 500 ms se agrega un punto a `accumulatedTimelinePoints` y se publica `_currentSessionData.value = ArrayList(accumulatedTimelinePoints)`. Es una copia entera de la lista, que crece hasta 25.000 puntos (unas 3,5 h), dos veces por segundo toda la noche, aunque la pantalla esté apagada y nadie mire el gráfico. Además, `removeAt(0)` sobre un `ArrayList` lleno es O(n). Arreglo: buffer circular de tamaño fijo, publicar solo cuando haya algún observador de la UI (o con menos frecuencia) y no copiar con la pantalla apagada. Prioridad según lo que den las noches de prueba: si la batería queda bien por debajo del 10 %, es una mejora menor.
 
 ### Fase 3 — opcional, solo si hace falta
 
