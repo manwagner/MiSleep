@@ -1,3 +1,15 @@
+> ## 🍴 MiSleep — fork personal
+>
+> Este repo es un **fork de [Snore Detector](https://github.com/elgrande73/FOSS-snore-detector-android-app)** de **elgrande73**, distribuido bajo **Apache License 2.0** (ver [`LICENSE`](LICENSE)). Todo el mérito del código original es de su autor.
+>
+> **Para qué:** monitoreo de ronquidos en un Galaxy S23 de uso personal, como fuente de datos del proyecto sleepLab (reemplaza a Sleep as Android).
+>
+> **Qué cambia respecto del original: por ahora nada.** El código fuente, el package (`com.aistudio.snoredetector.afkwd`) y las versiones son los de upstream v1.1.1 (`4ab6af4`). Solo se agregaron `CLAUDE.md`, `docs/FACTIBILIDAD.md` y esta sección. Los cambios (package propio, export para sleepLab, estadísticas por noche) llegan después de dos noches de prueba con el código sin modificar; ver [`docs/FACTIBILIDAD.md`](docs/FACTIBILIDAD.md).
+>
+> El README original sigue abajo sin cambios.
+
+---
+
 # Snore Detector
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
