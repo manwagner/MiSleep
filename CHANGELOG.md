@@ -3,6 +3,7 @@
 ## MiSleep (fork) — sin publicar
 
 - Fork de Snore Detector v1.1.1 (upstream `4ab6af4`) a `manwagner/MiSleep`. **Sin cambios de código**: se agregan `CLAUDE.md`, `docs/FACTIBILIDAD.md` y una sección de fork al inicio del `README.md`.
+- `docs/pruebas-noches.md`: plantilla para registrar las dos noches de prueba con el código original.
 
 ## 1.1.1
 

@@ -16,6 +16,7 @@ Análisis de factibilidad y plan por fases: `docs/FACTIBILIDAD.md`.
 - **Las noches 1 y 2 se prueban con el código SIN modificar** (upstream `4ab6af4`, v1.1.1). No renombrar el package, no agregar features ni cambiar versiones hasta tener los resultados: si algo falla, tiene que quedar claro que es el teléfono y no un bug propio.
 - El package sigue siendo `com.aistudio.snoredetector.afkwd` (también en debug: no hay `applicationIdSuffix`). El renombre a `ar.manwagner.misleep` es Fase 2.
 - Criterio de paso: 2 de 2 noches completas sin corte y ≤ 10 % de batería (ver `docs/FACTIBILIDAD.md`, Fase 0).
+- **Registro de cada noche**: `docs/pruebas-noches.md` (checklist de la noche y de la mañana, comandos y tabla a completar). Las salidas de `batterystats` se guardan al lado, como `docs/batterystats-noche-N.txt`.
 
 ## Toolchain (Mac M2)
 - **Java**: no hay `java` en PATH. Usar el JBR 17 de Android Studio:
