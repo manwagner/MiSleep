@@ -8,8 +8,9 @@ Registro de las noches de prueba con el código **sin modificar** (upstream v1.1
 
 1. **Cargá el teléfono al 100 % y desenchufalo** antes de dormir. Si queda cargando toda la noche, el % de batería no sirve como medida. `batterystats --charged` cuenta desde la última carga completa, así que también queda limpio.
 2. **Revisá que no graben otras apps**: Sleep as Android sin tracking ni arranque automático, y SnoreLab cerrada.
-3. **Abrí Snore Detector, iniciá la grabación** y anotá la hora y el % de batería.
-4. **Comprobá que aparezca la notificación persistente** de la app.
+3. **No dejes nada sonando** en el teléfono (música, podcast, ruido blanco): mientras haya un reproductor activo, la app no registra ronquidos (ver `docs/como-detecta-ronquidos.md`).
+4. **Abrí Snore Detector, iniciá la grabación** y anotá la hora y el % de batería.
+5. **Comprobá que aparezca la notificación persistente** de la app.
 
 ## A la mañana
 

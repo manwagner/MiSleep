@@ -4,6 +4,8 @@
 
 - Fork de Snore Detector v1.1.1 (upstream `4ab6af4`) a `manwagner/MiSleep`. **Sin cambios de código**: se agregan `CLAUDE.md`, `docs/FACTIBILIDAD.md` y una sección de fork al inicio del `README.md`.
 - `docs/pruebas-noches.md`: plantilla para registrar las dos noches de prueba con el código original.
+- `docs/como-detecta-ronquidos.md`: cómo captura, detecta y guarda clips la app original. Incluye limitaciones conocidas: se pausa con multimedia sonando, no avisa si pierde el micrófono y no registra sesiones.
+- `docs/FACTIBILIDAD.md`, Fase 2: anotada la copia del gráfico en vivo cada 500 ms como gasto de batería evitable.
 
 ## 1.1.1
 

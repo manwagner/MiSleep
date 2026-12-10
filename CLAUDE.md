@@ -5,7 +5,10 @@ App personal de monitoreo de sueño para el **Galaxy S23** de Martin, en Kotlin 
 
 Es un **fork de [Snore Detector](https://github.com/elgrande73/FOSS-snore-detector-android-app)** (elgrande73, Apache 2.0). Remotos: `origin` = `manwagner/MiSleep`, `upstream` = el original. La licencia y la atribución al autor original se mantienen siempre (`LICENSE`, encabezado del `README.md`).
 
-Análisis de factibilidad y plan por fases: `docs/FACTIBILIDAD.md`.
+Documentación del proyecto:
+1. `docs/FACTIBILIDAD.md`: análisis de factibilidad y plan por fases (Fase 2 incluye la lista de mejoras pendientes).
+2. `docs/como-detecta-ronquidos.md`: cómo captura, detecta y guarda clips la app original, qué no guarda y sus limitaciones conocidas.
+3. `docs/pruebas-noches.md`: checklist y registro de las noches de prueba.
 
 ## Relación con sleepLab
 - MiSleep **reemplaza a Sleep as Android (SaA)** como fuente de ronquido de `~/Projects/sleepLab`.
@@ -37,3 +40,5 @@ Análisis de factibilidad y plan por fases: `docs/FACTIBILIDAD.md`.
 2. **Detener Sleep as Android esa noche**: no iniciar el tracking y apagar su auto-start (*After fall asleep*), que si arranca le gana o le pierde el micrófono. Lo mismo con **SnoreLab** (`com.snorelab.app`, también instalada en el S23).
 3. **Permisos**: micrófono y notificaciones concedidos; en Settings, *Save Audio Recordings (.WAV)* ON (viene ON por defecto).
 4. **Arranque manual** al acostarse con la app en pantalla (Android 15 no deja arrancar un FGS `microphone` desde background); detener a la mañana.
+5. **Nada sonando en el teléfono** (música, podcast, ruido blanco): con `ignoreDuringMediaPlayback`, que viene activado por defecto, la detección se pausa mientras haya un reproductor activo.
+6. **Cómo verificarlo por adb** (2026-12-10, todo OK): `dumpsys deviceidle whitelist` tiene que listar `user,com.aistudio.snoredetector.afkwd`, y `dumpsys alarm` no tiene que mostrar una alarma pendiente de `com.urbandroid.sleep/.autostart.AutoTrackingService`.
